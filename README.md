@@ -1,0 +1,2 @@
+# autonomous-generative-trading-with-reinforcement-learning
+**TITLE:** Autonomous Generative Trading with Reinforcement Learning**DESCRIPTION:**  This system integrates Generative AI to create synthetic market data and uses Reinforcement Learning (RL) for autonomous strategy evolution. The AI generates diverse scenarios for training while learning optimal trading strategies through trial and error in simula
